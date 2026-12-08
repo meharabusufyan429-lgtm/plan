@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-stone-50 text-stone-800 font-sans dark:bg-stone-950 dark:text-stone-100}
+.card{@apply bg-white dark:bg-stone-900 rounded-2xl shadow-sm border border-stone-200/70 dark:border-stone-800 p-5}
+.inp{@apply w-full rounded-xl border border-stone-200 dark:border-stone-700 bg-transparent px-3 py-2 text-sm outline-none focus:border-brand}
+.btn{@apply bg-brand text-white rounded-xl px-4 py-2 text-sm font-medium hover:opacity-90 transition}
+.btn2{@apply border border-stone-200 dark:border-stone-700 rounded-xl px-3 py-2 text-sm hover:bg-stone-100 dark:hover:bg-stone-800 transition}
